@@ -32,11 +32,11 @@ untuk lebih jelaskan perhatikanlah gambar di bawah ini.
 
 6. Selanjutnya kita wajib menyalakan aplikasi XAMPP,
 lalu klik start pada option apache dan mysql. 
-ini bertujuan agar kita dapat memanggil program tersebut melalui web.
+ini bertujuan agar kita dapat memanggil program tersebut melalui google chrome.
 
 ![image](https://user-images.githubusercontent.com/62318131/84568756-cc7d5480-adab-11ea-939c-25710bcc8850.png)
 
-7. Selanjutnya kita membuka web,
+7. Selanjutnya kita membuka google chrome,
 lalu ketik localhost/lat1/latihan1.html 
 maka hasilnya seperti pada gambar di bawah ini.
 Kemudian kita isi formulir tersebut, lalu klik kirim.
@@ -47,7 +47,7 @@ Kemudian kita isi formulir tersebut, lalu klik kirim.
 
 ![image](https://user-images.githubusercontent.com/62318131/84568761-d4d58f80-adab-11ea-9cbd-c2a48c167d5d.png)
 
-9. Selanjutnya kita membuka web,
+9. Selanjutnya kita membuka google chrome,
 lalu ketik localhost/lat1/latihan1.html 
 maka hasilnya seperti pada gambar di bawah ini.
 Kemudian kita isi formulir tersebut, lalu klik kirim.
