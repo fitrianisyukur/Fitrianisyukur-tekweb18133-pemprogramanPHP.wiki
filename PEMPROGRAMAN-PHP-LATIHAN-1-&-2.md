@@ -1,7 +1,8 @@
 ## **FITRIANI SYUKUR - 1800016133 / TEKWEB LANJUT C / PRAKTIKUM TEKWEB LANJUT D**
 
-1. Langkah pertama, kita akan membuat codingan Latihan 1, 
-kemudian kita save dengan nama latihan1.html
+1. Langkah pertama, kita akan membuat codingan 
+Latihan 1, kemudian kita save dengan nama latihan1.html
+
 ![image](https://user-images.githubusercontent.com/62318131/84568735-a5268780-adab-11ea-9523-5816dc19e51e.png)
 
 2. Lalu membuat codingan hasil output latihan 1, 
